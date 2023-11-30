@@ -2,7 +2,7 @@
 ## What does flourishing look like in a network? 
 - ...
 
-## Discoveries in physical science 
+## Discoveries via network analysis in physical science 
 - ...
 
 ## Network analysis of scientific discovery (the process of science)
