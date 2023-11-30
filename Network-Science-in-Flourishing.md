@@ -6,6 +6,8 @@
 - ...
 
 ## Network analysis of scientific discovery (the process of science)
+- [Surprising combinations of research contents and contexts are related to impact and emerge with scientific outsiders from distant disciplines]()
+    - Explores the degree to which impact in science and technology is associated with surprising breakthroughs, and how those breakthroughs arise. Identifying breakthroughs across science and technology requires models that distinguish surprising from expected advances at scale. Shows through hypergraphs that surprise in terms of unexpected combinations of contents and contexts predicts outsized impact (within the top 10% of citations). These surprising advances emerge across, rather than within, researchers or teams—most commonly when scientists from one field publish problem-solving results to an audience from a distant field.
 - ...
 
 
