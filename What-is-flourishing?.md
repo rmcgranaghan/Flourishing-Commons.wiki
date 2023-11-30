@@ -8,10 +8,16 @@ What I hope is that this can be a threshold moment that we are attempting to giv
 - Danielle Allen [Justice by Means of Democracy](https://www.goodreads.com/book/show/62707936-justice-by-means-of-democracy)
 - .
 
-
 ## Academic Papers
 
+## Other publications
+- [Flourishing Commons newsletter](https://ryanmcgranaghan.substack.com/)
+    - A newsletter attempting to give language to and be a space for knowledge and cultural commons. Posts are musings about the flourishing of these commons across science, community, writing, design, complexity, engineering, music and the intriguing echoes between them
 
 
 
-[A live network of different lenses each offering a way of understanding flourishing](https://embed.kumu.io/0ddac48e30c658d4ddeabe8f0d338d47). Join here to participate in constellating the ideas together. 
+----
+## Interactive maps
+- [A live network of different lenses each offering a way of understanding flourishing](https://embed.kumu.io/0ddac48e30c658d4ddeabe8f0d338d47). Join here to participate in constellating the ideas together. 
+- [A live network of the dimensions of flourishing](https://kumu.io/rymc1012/dimensions-of-flourishing#initial)
+- ...
